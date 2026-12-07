@@ -91,7 +91,7 @@
       url: https://drive.google.com/file/d/1yGSuJc6IXqUUYScKE4F0_2iCFsK8gSkd/view?usp=drive_link
   recording:
     url: https://york-ac-uk.zoom.us/rec/share/ilhWBihrvFmT78xKaolBoU8H-tEgC-JWmuG_iJcrtNrLrQK72zfnXMno2dSXv4Xv.FUUlPir0-Te-_7BJ
-    password: %3EmYpAT
+    password: "%3EmYpAT"
   
 
 - title: "Testing and Continuous Integration"
